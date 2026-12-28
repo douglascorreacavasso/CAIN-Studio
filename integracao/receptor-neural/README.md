@@ -14,3 +14,7 @@ Partida a frio: sem propor pontuação neural até haver pelo menos 20 candidato
 - Perfil B, inicialização idêntica, permaneceu sem exemplos; estado cruzado e recibos falsos rejeitados. Reabertura, deduplicação e snapshot corrompido testados. Repetição com validação nativa restore obteve números idênticos.
 
 Testar: `node test-receiver-neural.cjs CAMINHO/laboratory.js DIRETORIO_QA_EXISTENTE` usando o pacote oficial R24 verificado. Nenhum dado real do receptor é necessário para essa prova. Essa melhora em classificação sintética não comprova que os 66 receptores aprenderam, nem garante criatividade, utilidade ou vantagem universal. O passo seguinte é conectar a cada domínio os descritores e resultados verdadeiros, preservar os perfis próprios e testar de forma independente, sem promover automaticamente.
+
+## Snapshot portátil v2
+
+`receiver-neural-v2.cjs` conserva identidade, modelo, esquema e guardas de v1, porém assina a serialização canônica recursivamente ordenada do snapshot. O teste `test-receiver-neural-v2.cjs` refaz a classificação sintética, confirma reabertura após reordenação de propriedades como em Python, e migra um snapshot legado v1 íntegro sem modificar o estado aceito; snapshot adulterado/misturado continuam recusados. Não alterar os receptores já homologados apenas por substituir bytes: faça a migração em candidato isolado, preserve o backup e valide o entrypoint. A canonicalização do recibo do domínio continua responsabilidade do verificador específico.
