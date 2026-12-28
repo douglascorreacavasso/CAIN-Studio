@@ -1,3 +1,7 @@
+# CAIN Studio R19 (candidato paralelo)
+
+[Nova linha R18/R19, testes locais e guia Windows](rodadas/CAIN-Studio-R19/README.md). A linha Alpha e seus instaladores anteriores permanecem preservados.
+
 # CAIN V2.0 Alpha 14 — política neural experimental e transferência independente
 
 [Instalador Windows x64 (após CI)](https://github.com/douglascorreacavasso/CAIN---Autotelic/releases/download/v2.0.0-alpha.14/CAIN-Autotelic-Setup-x64.exe) · [Rodada 5/5: evidências](documentos/ALPHA14_RODADA5.md) · [Relatório consolidado](documentos/CAIN_V2_CINCO_RODADAS.md) · [Alpha 13 homologada (rollback)](https://github.com/douglascorreacavasso/CAIN---Autotelic/releases/tag/v2.0.0-alpha.13). A política neural é experimental, optativa e exige ensaio funcional antes de arquivar. Transferência a receptores independentes pré-qualificados foi comprovada sob quatro condições de massa, sem vantagem demonstrada da combinação sobre o controle. A promoção sincroniza código, instalador, index e manifesto.

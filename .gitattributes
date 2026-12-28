@@ -1,2 +1,5 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# CAIN R19 candidate source: exact hashes
+rodadas/CAIN-Studio-R19/** -text
