@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "installer_sha256": "be649eb1df2dd16479cf2e8bf0cc07177235a7cdd71a54d9f78c0b725e702ec2",
+  "payload_files": 324,
+  "first_install": true,
+  "same_version_reinstall": true,
+  "uninstall_rollback": true,
+  "profile_sentinel_preserved": true,
+  "original_R17_sha_unchanged": true,
+  "selftest_assets": 14,
+  "document_extraction": true,
+  "native_hidden": {
+    "oldMath": true,
+    "ambiguous": true,
+    "proposed": true,
+    "visible": true,
+    "engine": true,
+    "controls": true,
+    "title": "CAIN Studio · R19",
+    "ast": {
+      "op": "nand",
+      "a": {
+        "op": "var",
+        "i": 0
+      },
+      "b": {
+        "op": "var",
+        "i": 1
+      }
+    }
+  },
+  "update_checker_offline": true,
+  "no_remote_update_executed": true,
+  "downgrade_guard_source": true,
+  "downgrade_not_dynamic_tested": true,
+  "no_production_install": true,
+  "no_restart": true
+}

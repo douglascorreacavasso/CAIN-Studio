@@ -1,0 +1,30 @@
+{
+  "checks": [
+    {
+      "version": "R18",
+      "old_game_preserved": true,
+      "old_math_preserved": true,
+      "new_visible": true,
+      "ambiguous": true,
+      "scalar_receiver": true,
+      "invalid_receipt_rejected": true,
+      "receiver_feedback_persisted": true,
+      "effect_available": true,
+      "js_errors": []
+    },
+    {
+      "version": "R19",
+      "old_game_preserved": true,
+      "old_math_preserved": true,
+      "new_visible": true,
+      "ambiguous": true,
+      "scalar_receiver": true,
+      "invalid_receipt_rejected": true,
+      "receiver_feedback_persisted": true,
+      "effect_available": true,
+      "js_errors": []
+    }
+  ],
+  "pass": true,
+  "scope": "headless Chromium standalone user HTML entry; not native WebView2 installer"
+}

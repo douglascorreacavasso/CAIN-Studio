@@ -1,0 +1,117 @@
+{
+  "schema": "cain-r18-r19-final-runtime-candidate/1",
+  "runtime_receiver_tests_passed": 42,
+  "seeded_tests_total": 42,
+  "seeds": [
+    839201,
+    730941,
+    891307
+  ],
+  "fewshot_prior_holdout": {
+    "analog": {
+      "solved": 7,
+      "abstained": 5,
+      "incorrectProposal": 0,
+      "work": 16569,
+      "queries": 19,
+      "ms": 2.9149999999999565
+    },
+    "cold": {
+      "solved": 0,
+      "abstained": 12,
+      "incorrectProposal": 0,
+      "work": 935124,
+      "queries": 24,
+      "ms": 23.652999999999928
+    },
+    "warm": {
+      "solved": 0,
+      "abstained": 12,
+      "incorrectProposal": 0,
+      "work": 34944,
+      "queries": 24,
+      "ms": 2.4560000000000883
+    },
+    "meta": {
+      "solved": 0,
+      "abstained": 12,
+      "incorrectProposal": 0,
+      "work": 1034808,
+      "queries": 24,
+      "ms": 107.75790000000003
+    }
+  },
+  "router_new_holdout": {
+    "prior": {
+      "router": {
+        "solved": 2,
+        "abstained": 4,
+        "wrong": 0,
+        "used": 8790,
+        "queries": 10,
+        "cacheHits": 0,
+        "build": 0
+      },
+      "samePriorBaseline": {
+        "solved": 2,
+        "abstained": 4,
+        "wrong": 0,
+        "used": 8790,
+        "queries": 10,
+        "cacheHits": 0,
+        "build": 0
+      }
+    },
+    "isolated": {
+      "router": {
+        "solved": 0,
+        "abstained": 6,
+        "wrong": 0,
+        "used": 42477,
+        "queries": 12,
+        "cacheHits": 17,
+        "build": 25005
+      },
+      "warmBaseline": {
+        "solved": 0,
+        "abstained": 6,
+        "wrong": 0,
+        "used": 17472,
+        "queries": 12,
+        "cacheHits": 0,
+        "build": 0
+      },
+      "oldMeta": {
+        "solved": 0,
+        "abstained": 6,
+        "wrong": 0,
+        "used": 517404,
+        "queries": 12,
+        "cacheHits": 0,
+        "build": 0
+      }
+    }
+  },
+  "router_tiny_budget": {
+    "status": "abstain_budget",
+    "used": 1
+  },
+  "proofs_sha256": {
+    "PROOF-R18-R19-839201.json": "2570fedb1e471c2470536a37060c0c29fc0cd47b0a86cab67d7895c5a15d799f",
+    "PROOF-R18-R19-730941.json": "17b2d15f88210319a3acbce8186582d2294c300aeb66755c398d51d04606ea05",
+    "PROOF-FEW-SHOT-730941.json": "e5b48a53c246e75c7b8059f60f841d905d29fd9138bb0c40e2765f90e488ac68",
+    "PROOF-R18-R19-891307.json": "a8a4465297b6b6bf5e7ccb6db29c793e461297e9884efe8ccbf38794d6308635",
+    "PROOF-ROUTER-891307.json": "922b056c2f7ef32e124631c3890f39fbf4803e689cf9763ee329274a20967623",
+    "R19-ROUTER-CHANGE.json": "72df322ce25b26f9e218f0bf06440f041021bd4bcbe770d18eca3ff895a00d17"
+  },
+  "source_sha256": {
+    "R18": "2c97fde2928b5cb6d2c1a0918c3d886ff6f9be7609805ffc0ec80d635b9c464e",
+    "R19_pre_router": "4b59e956c2eeed315ed34fe113b5f3c8cc99dde3f9ed2376ee1d92c159d1d686",
+    "R19_final": "59f4b0bc42d8b42200a9d29c955283917bea2951ecff56ed8a622fa154efde08",
+    "UI": "6d90947ab3fdd7f80fe8fd5f0fce48987fe4e572f56668bad82f6b1d09686206"
+  },
+  "no_current_install": true,
+  "native_build_pending": true,
+  "browser_qa_pending": true,
+  "limitations": "finite Boolean analogies conditional on supplied structural prior; procedural single effects only; no unrestricted invention and no weights trained; negative outcomes retained"
+}

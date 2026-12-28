@@ -1,0 +1,15 @@
+{
+  "status": "PASS_INSTALLED_NOT_OPENED",
+  "version": "19.0.0",
+  "installer_sha256": "be649eb1df2dd16479cf2e8bf0cc07177235a7cdd71a54d9f78c0b725e702ec2",
+  "installed_exe_sha256": "d0d7016ef4d75bd24aec53841f847b73ffc0bb87ad414fba333b253888c0fc22",
+  "payload_sha_verified": 324,
+  "registered_version": "19.0.0",
+  "r17_exe_preserved": true,
+  "r19_profile_untouched": true,
+  "profile_existed_before": false,
+  "no_restart": true,
+  "no_force_close": true,
+  "installer_exit": 0,
+  "qa_proof_sha256": "493cafa85f8b37902fb77f603ddd031132de24d6aa017c5f7a9037875db50a5a"
+}
