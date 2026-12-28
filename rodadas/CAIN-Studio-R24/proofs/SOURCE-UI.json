@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "actual_http_playwright": true,
+  "R19_navigation": true,
+  "import_export": true,
+  "verified": true,
+  "feedback": true,
+  "duplicate_refused": true,
+  "abstention": true,
+  "invalid_refused": true,
+  "origin_refused": true,
+  "history_count": 2,
+  "js_errors": [],
+  "profile_isolated": true
+}

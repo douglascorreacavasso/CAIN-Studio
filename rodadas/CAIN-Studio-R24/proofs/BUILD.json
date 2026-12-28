@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "exe_sha256": "36313f01f538e54f40980c1dda6057bf1544e1df23d7723104f9cffc90a07908",
+  "bytes": 10597430,
+  "elapsed": 53.03,
+  "planning_assets": 33,
+  "icon_original_sha256": "e1844feef323bb58a31028c264eefcd158dd65f4ab8b3f3fd8d238cf06c789b3",
+  "native_qa_pending": true
+}

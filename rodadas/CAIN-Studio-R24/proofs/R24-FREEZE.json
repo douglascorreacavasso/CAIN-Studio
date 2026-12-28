@@ -1,0 +1,22 @@
+{
+  "sha256": {
+    "R24/engine/planner.js": "1918e8b5c9ccaedad239a0bf74f38c9229ad6abcdda4539951c42c50f6d2c58b",
+    "R22/engine/planner.js": "03ccd4c4e65606e718ee5090704b9303d6b2a3847291302294da7e7ef1cb9629",
+    "R23/engine/planner.js": "6896713ba99fa1cf44bfc86c7ad346c8352ef0504c2299e314677734e5d46623",
+    "tests/r24-fixtures.js": "e07dd43862fef51e0508137c8391b8fbc1278dcc733d86aea3c67c8a00701d6a",
+    "tests/r24-benchmark.js": "7be580430dcebfadfe73dd2d064d11ea3f273e06cd7a3ce9ba57207d12b5da22",
+    "tests/receiver.js": "e3328755e652b27b9bf4ed17ecc6a6cee60bacd76c69cb773d0c829ee5db7912",
+    "proofs/R24-CALIBRATION-MEMORY.json": "2502750ef22d3bba1be61d04088fd9c2dd31aa032b6436f8b76bf26b6f3eb026",
+    "proofs/R24-CALIBRATION-PROOF.json": "524a4a8d7d5987974ecf436de98f1952df9d4feeb854a493785d0bdf03688520",
+    "proofs/TRAIN-MEMORY.json": "ea1c9e2fe7682e65e472897bb2566fd023078c1097773655cfffc2ec6690ae78"
+  },
+  "frozen_utc": 1798433431.982389,
+  "decision": "Require zero invalid proposals, no reduction in utility/solution/abstention vs accounted R22 and empty R24, and cost improvement aggregated plus domain-specific losses disclosed. No tuning after holdout. Pilot only, no general claim.",
+  "family_disjoint": true,
+  "budgets": [
+    120,
+    450
+  ],
+  "n_per_family_per_budget": 12,
+  "holdout_seed_generated_after_freeze": true
+}

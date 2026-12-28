@@ -1,0 +1,7935 @@
+{
+  "phase": "holdout",
+  "seed0": 757835547,
+  "train": [
+    "inspection-stack",
+    "ledger-check",
+    "relay-lock"
+  ],
+  "validation": [
+    "checkpoint-merge",
+    "gated-paint"
+  ],
+  "holdout": [
+    "checksum-stages",
+    "dual-flag-routing",
+    "panel-latches",
+    "budgeted-cart",
+    "keyed-transform",
+    "locked-terminal"
+  ],
+  "calibratedRecords": 4,
+  "metrics": {
+    "120": {
+      "a": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 58,
+        "correctAbstentions": 12,
+        "meanUtility": 0.9722222222222222,
+        "meanWork": 58.041666666666664,
+        "totalWork": 4179,
+        "valid": 58,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 58,
+        "correctAbstentions": 12,
+        "meanUtility": 0.9722222222222222,
+        "meanWork": 55.208333333333336,
+        "totalWork": 3975,
+        "valid": 58,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 60,
+        "correctAbstentions": 12,
+        "meanUtility": 1,
+        "meanWork": 34,
+        "totalWork": 2448,
+        "valid": 60,
+        "macroSuccess": 24,
+        "failedFallback": 12
+      },
+      "e": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 58,
+        "correctAbstentions": 12,
+        "meanUtility": 0.9722222222222222,
+        "meanWork": 55.208333333333336,
+        "totalWork": 3975,
+        "valid": 58,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "450": {
+      "a": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 60,
+        "correctAbstentions": 12,
+        "meanUtility": 1,
+        "meanWork": 58.44444444444444,
+        "totalWork": 4208,
+        "valid": 60,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 60,
+        "correctAbstentions": 12,
+        "meanUtility": 1,
+        "meanWork": 55.611111111111114,
+        "totalWork": 4004,
+        "valid": 60,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 60,
+        "correctAbstentions": 12,
+        "meanUtility": 1,
+        "meanWork": 34,
+        "totalWork": 2448,
+        "valid": 60,
+        "macroSuccess": 24,
+        "failedFallback": 12
+      },
+      "e": {
+        "n": 72,
+        "reachable": 60,
+        "solved": 60,
+        "correctAbstentions": 12,
+        "meanUtility": 1,
+        "meanWork": 55.611111111111114,
+        "totalWork": 4004,
+        "valid": 60,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    }
+  },
+  "byFamily": {
+    "checksum-stages": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68.66666666666667,
+        "totalWork": 1648,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68.66666666666667,
+        "totalWork": 1648,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 14,
+        "totalWork": 336,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68.66666666666667,
+        "totalWork": 1648,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "dual-flag-routing": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68,
+        "totalWork": 1632,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68,
+        "totalWork": 1632,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 76,
+        "totalWork": 1824,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 24
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 68,
+        "totalWork": 1632,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "panel-latches": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 22,
+        "correctAbstentions": 0,
+        "meanUtility": 0.9166666666666666,
+        "meanWork": 101.79166666666667,
+        "totalWork": 2443,
+        "valid": 22,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 22,
+        "correctAbstentions": 0,
+        "meanUtility": 0.9166666666666666,
+        "meanWork": 101.79166666666667,
+        "totalWork": 2443,
+        "valid": 22,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 20,
+        "totalWork": 480,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 22,
+        "correctAbstentions": 0,
+        "meanUtility": 0.9166666666666666,
+        "meanWork": 101.79166666666667,
+        "totalWork": 2443,
+        "valid": 22,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "budgeted-cart": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 40,
+        "totalWork": 960,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 30,
+        "totalWork": 720,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 30,
+        "totalWork": 720,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 30,
+        "totalWork": 720,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "keyed-transform": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 46,
+        "totalWork": 1104,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 39,
+        "totalWork": 936,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 39,
+        "totalWork": 936,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 39,
+        "totalWork": 936,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "locked-terminal": {
+      "a": {
+        "n": 24,
+        "reachable": 0,
+        "solved": 0,
+        "correctAbstentions": 24,
+        "meanUtility": 1,
+        "meanWork": 25,
+        "totalWork": 600,
+        "valid": 0,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 0,
+        "solved": 0,
+        "correctAbstentions": 24,
+        "meanUtility": 1,
+        "meanWork": 25,
+        "totalWork": 600,
+        "valid": 0,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 0,
+        "solved": 0,
+        "correctAbstentions": 24,
+        "meanUtility": 1,
+        "meanWork": 25,
+        "totalWork": 600,
+        "valid": 0,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 0,
+        "solved": 0,
+        "correctAbstentions": 24,
+        "meanUtility": 1,
+        "meanWork": 25,
+        "totalWork": 600,
+        "valid": 0,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    }
+  },
+  "paired": {
+    "120": {
+      "costWin": 24,
+      "costLoss": 12,
+      "costTie": 36,
+      "utilityWin": 2,
+      "utilityLoss": 0,
+      "utilityTie": 70
+    },
+    "450": {
+      "costWin": 24,
+      "costLoss": 12,
+      "costTie": 36,
+      "utilityWin": 0,
+      "utilityLoss": 0,
+      "utilityTie": 72
+    }
+  },
+  "rows": [
+    {
+      "family": "checksum-stages",
+      "seed": 757835547,
+      "budget": 120,
+      "inputHash": "da5868a3f74e32adff68e5a7c79d7f4a01626dc7745824d66d26d09c82a6ee87",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835548,
+      "budget": 120,
+      "inputHash": "4db7ef4ae2b69045d274baa733872ca90cfd33b3a6b911cec636b37b4693bac6",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835549,
+      "budget": 120,
+      "inputHash": "9f6a0b57bd3b4add116c9306a1fe358c16efb208e24b6dbd59c57d27c536157a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835550,
+      "budget": 120,
+      "inputHash": "871233f327e97392631efb11dbb08c895854b662487d721911b3a64c120f8bed",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835551,
+      "budget": 120,
+      "inputHash": "8e0ef0897c6122b6bd97e635987f0b37cdc31a31a4eab8df998a6bbb0a9e72e0",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 16,
+        "oracleOps": 96
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835552,
+      "budget": 120,
+      "inputHash": "e086a0ca4c8c3defb9672e95a5aaeeb37ccd6148ff4f7fef7cc21a89fa168eaf",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835553,
+      "budget": 120,
+      "inputHash": "837c8f06030a7b0d7549fb47acd6f3815b7c8d969e287f98a71ba4526bc8e9ff",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 88
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835554,
+      "budget": 120,
+      "inputHash": "99f0e3aa4221b3820bb7265aa6cec0c059188c3ed3c962f71359e84e89f8d0ef",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 16,
+        "oracleOps": 96
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835555,
+      "budget": 120,
+      "inputHash": "fdeb287db3c9f648536c9bfde77cdd66faaa4d06b7460dae525d8d720bac5191",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 88
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835556,
+      "budget": 120,
+      "inputHash": "99cebda9e9cd0104280c659bc944bf0f78e3dc5802cf56f90c687f9f969633b3",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835557,
+      "budget": 120,
+      "inputHash": "0bf806f4584bd53811ee27c6bc06e1c8dd053410f5080fcc87557e79009851c1",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835558,
+      "budget": 120,
+      "inputHash": "e1fd54199f99db632e46431613a66cf7721458ba565d44d99bb41174a589996b",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836547,
+      "budget": 120,
+      "inputHash": "3ad7a553f855f3cdf89c681ab84fff519985d61b2c19f3ea2927688553ec0a66",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836548,
+      "budget": 120,
+      "inputHash": "5837972e34954406fa2df2307cb5ff2b1d892a4533b637dfa397423b42594bfb",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836549,
+      "budget": 120,
+      "inputHash": "a3a2c23da7656009d26ac4940469c242231009266e83819866638d4d926b5135",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836550,
+      "budget": 120,
+      "inputHash": "c18b42ece543971eb5b6bae5c9d80d1f60e9512c32c8dfc7fa5ed63ebdaf1a17",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836551,
+      "budget": 120,
+      "inputHash": "bc1e59cbbdd7534032b32701f31943a079feace98260fb4406e84d390e81b4da",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836552,
+      "budget": 120,
+      "inputHash": "13a43cbc2b06073702541cfbb6d0a855327a1939f8492e2dc7e898ce671c5d52",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836553,
+      "budget": 120,
+      "inputHash": "8d96bc147617145bd6920ffd58cc5fe69d25876a9744ea03a5780b3f57753861",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836554,
+      "budget": 120,
+      "inputHash": "d4c48ec758e9225b5a07857ac64c1b993cad9193acca57826cae67d17dfaad8e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836555,
+      "budget": 120,
+      "inputHash": "e5c8f0b0a5d5d640376f9bd8020c1bfd24d646bf6b36c9f2aa04039daa87f590",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836556,
+      "budget": 120,
+      "inputHash": "2939229a91c34155c7906f5b9159c7a357fb6d0cb664fcd8702b421fbc2ffed5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836557,
+      "budget": 120,
+      "inputHash": "6afad9685e6744b1cd6046286e4d477388d22caa65696e1c6c92e95bc4e058fb",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836558,
+      "budget": 120,
+      "inputHash": "35f1bdcacf67e83ba3c436f8fb66b44ece34fb946c78eeda3ebe3a0668ee520a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837547,
+      "budget": 120,
+      "inputHash": "6f619c1d5706579fbaef0e4f289ce17f3bcbee083826b5a971eeaa09cee25ade",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 22,
+        "oracleOps": 135
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 117,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 117,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 117,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837548,
+      "budget": 120,
+      "inputHash": "d35cc830d856e24dfeb4498b62075e00495a4a8cd52b6488b9db0dc8418e1e1a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 26,
+        "oracleOps": 153
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837549,
+      "budget": 120,
+      "inputHash": "437f76902175b87a83a5666cdc88cc4aadf74e1d175e1b7f9e232bab35b0e668",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837550,
+      "budget": 120,
+      "inputHash": "e6c75e9abc6e8422a5a20f4c55553dfa157670c920a2c81efa46c15b095bb6c6",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 126
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837551,
+      "budget": 120,
+      "inputHash": "4a1beae4d0ae3434b1ef9df3a11322e145565a634e510b98d23261df5d753742",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837552,
+      "budget": 120,
+      "inputHash": "ce23343321cbade2312ae5cfd762744a7d0d5d517d1531d9c6528c2ccaf02bde",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_budget"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_budget"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_budget"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837553,
+      "budget": 120,
+      "inputHash": "cc5795b03c8a1e59d589f0c76593d44f27010052314a5f5612993141e8a9867a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837554,
+      "budget": 120,
+      "inputHash": "e928d382b24cdb601be88a589dc0a05045d5b514ce75603c7418a67d45ef6746",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 31,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_budget"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_budget"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 0,
+        "best": null,
+        "used": 113,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_budget"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837555,
+      "budget": 120,
+      "inputHash": "d7404d24a9f5d52e9e11271e5fb3614f1691a71add4f92ef6575c2ad5b867f71",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837556,
+      "budget": 120,
+      "inputHash": "d5b18bf7b5195d8168116e52602b858d4e9974674d78d324191d285f35b2afa3",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837557,
+      "budget": 120,
+      "inputHash": "eac19a856272885d66a1b2392c78165aa306af5e55dc51c466d5b5e1f1fb3c6d",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 31,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837558,
+      "budget": 120,
+      "inputHash": "fae5ab688cfa9b40b6c5caab9d908c2856fa4e0c16839d44ecae9bb4f74671c9",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838547,
+      "budget": 120,
+      "inputHash": "6bf42b694704ff9d31bcae184f3ce98d1da4e9c7812ae728c86cd534312058cc",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 15,
+        "oracleOps": 55
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838548,
+      "budget": 120,
+      "inputHash": "c83a0fffec180c0ab7c0e4f6a4568fe1462dc7b791036e82010cc64831d62832",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 65
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838549,
+      "budget": 120,
+      "inputHash": "14e5fa5cb782195ef2412e43d639fa62f438d55feb1fcb5c5264b86fb42e4770",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838550,
+      "budget": 120,
+      "inputHash": "be1980023f47eebcf9f64ef3fe6f1ab7401ddb8d24f079ea911ff61a6650bdfc",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838551,
+      "budget": 120,
+      "inputHash": "ebb98f9fa03eca7869eb2aabdd009099ae321ca204b37b1754d862875708bf47",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838552,
+      "budget": 120,
+      "inputHash": "baa994b72a3ae76b19e2166d8c49651fdf1e1587afa094c2d4a38cf017a00c3b",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838553,
+      "budget": 120,
+      "inputHash": "427ee7b3328e61ec8da7fd29e529af5c7500c276c1a5d2457f79551653516cdf",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838554,
+      "budget": 120,
+      "inputHash": "40157b5ef2857287331e80b674f8f0f7645ae46ee46589e62bfbfc8eac893f56",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838555,
+      "budget": 120,
+      "inputHash": "197acc197326727c3462d91d0717c08aa81407a1ebf9b7514c772f52a3243db1",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838556,
+      "budget": 120,
+      "inputHash": "c6b8676177d1200ed604d1f2ebd13cd01fe4e8464618413a3bbb07a4c7c7e882",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838557,
+      "budget": 120,
+      "inputHash": "89858ccfa0c4f5a26f85ebb1f154b156e9449ceb4c63e9a6e95c77ed98b150ab",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838558,
+      "budget": 120,
+      "inputHash": "38730ccb0d6cd1bef7540a713c1649acfa72c19d4f8915e9b67fa417aed4664f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839547,
+      "budget": 120,
+      "inputHash": "9fb9af81f33117d7976fe8ab9277b722e9c3dbae49679c5697f08295cfc228de",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839548,
+      "budget": 120,
+      "inputHash": "41c6373e103b9680bdbfef09e3bf984fab2d1396d76555c770ac248bc9d7734b",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839549,
+      "budget": 120,
+      "inputHash": "af5d643f1bb099d7a50546468ad8a86be9a6af1cd428923c475dd64be25dad63",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839550,
+      "budget": 120,
+      "inputHash": "f9f56dbeaf499e5df557ada1c46b64017ea58e148e569f7ae696f1f376d1bf54",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839551,
+      "budget": 120,
+      "inputHash": "bd5c8b400d7e87cb1fdf5ddcc4398a2b845e3b6cf6b988b9bc88a7eef721616a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839552,
+      "budget": 120,
+      "inputHash": "747d54f95bed8e70fbea2d7813ec7e00258f2701c7e9510a1bee544659a86922",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839553,
+      "budget": 120,
+      "inputHash": "5e92dd6242a3003e98b47163a593807edd4f393119c21ff247ffb385e970ff81",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839554,
+      "budget": 120,
+      "inputHash": "ce31b39723e2c60e09a9b586ce59679908f9a76519b2af03055d15fbd155c4a2",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839555,
+      "budget": 120,
+      "inputHash": "692ebd7d257dc843ef853daeb2c684dc26a1663e5d31548e92f969f2c9007136",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839556,
+      "budget": 120,
+      "inputHash": "0797c74c14c83d1e255d0504c0b6852efb231c99242076f111d8b452b2d87e41",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839557,
+      "budget": 120,
+      "inputHash": "f63137bb270083d22dd3f0f4dbe26b43e7ab85ecc68cf058614eeafe6e4ca321",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839558,
+      "budget": 120,
+      "inputHash": "c98c1d4072cd24bfcae50ac102d532a71e1c6a912c92b0096057fa4af92b9995",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840547,
+      "budget": 120,
+      "inputHash": "c573e8345ff5006d8ef669a0e231c048f07932c4c1852ea02b64b4b445c7cc1b",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840548,
+      "budget": 120,
+      "inputHash": "1148876c436e6eb22ea90fcdb2ad34226edfe1b7986a426b516c77f9ca56511a",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840549,
+      "budget": 120,
+      "inputHash": "85a77afe7eb23d3cbd80b1cddf0786aaf7c8e8a9bd5b9fcf83bde3c0555da666",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840550,
+      "budget": 120,
+      "inputHash": "06f01a6c855fd8e552f6cd2d53dea5e5c415182d09bfa958c63c0acac6c357af",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840551,
+      "budget": 120,
+      "inputHash": "e8c7ccf731eae40adb3eaca744fd58a368f28a6d20d1198486524d3074f36163",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840552,
+      "budget": 120,
+      "inputHash": "8cb7416b3e52dbcd1dbf9866bd75b898144a4bfa486c4cf51e7e0b0362a34128",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840553,
+      "budget": 120,
+      "inputHash": "426078b3f9253189eef2292b9d31c88e8cd80dc85449199e26a5b4d8930e22aa",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840554,
+      "budget": 120,
+      "inputHash": "64e09d2d4d46abb5f4d5e6f2d8df4bee105601863908d11d2b22bb25c57e1ecf",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840555,
+      "budget": 120,
+      "inputHash": "4495a1e9d8c78901fe58e709f17af45ac93baf077ae1fe8c955eb5fe8e294dc8",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840556,
+      "budget": 120,
+      "inputHash": "b749dcffa359fd10e8c1aab3b94f5aa12367a8bb639cf05654f9776c4ad7bf89",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840557,
+      "budget": 120,
+      "inputHash": "f4b26043235d8fbd99f945223a27b1c603568eb8b678ffd444ba00ec44937515",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840558,
+      "budget": 120,
+      "inputHash": "b467587a689d03f35c38888f9e890a94a5d0ff4f025495c78589eee4d6ddb63f",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835547,
+      "budget": 450,
+      "inputHash": "b78aca663a2a7273f6db0ea65e4e9cc272cf1ac3781273de4faa7f822170d573",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835548,
+      "budget": 450,
+      "inputHash": "4e2843ddd4c2a8b56a2be43f1c08252c3e6c848525fc593cccc4b184b1c84422",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835549,
+      "budget": 450,
+      "inputHash": "67d9cf551647ba491b520afd1f4ebd4c9cb18c0cd991a5e5e5f22dba93cc4bee",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835550,
+      "budget": 450,
+      "inputHash": "36487289cf49eb22e5e323ae0acb6c5691abc585afd81b2da3176e07f73ca647",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835551,
+      "budget": 450,
+      "inputHash": "b817bcd4b707e575f970a31a7d0b8f02916684b31756d5e5cb02203e90ecd506",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 16,
+        "oracleOps": 96
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835552,
+      "budget": 450,
+      "inputHash": "91d96bea65062171618fc8b66e0b159e678b179220ab38e424d8dcb35dc17947",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835553,
+      "budget": 450,
+      "inputHash": "a6a3d520ed2b0ed09ffc163f2b890f70cd78a034875f865040066bbba31d40a5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 88
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 60,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835554,
+      "budget": 450,
+      "inputHash": "49ae5b9e6c2d7db83350f28cd324707f56320d922d682b9c8486499569d52ecf",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 16,
+        "oracleOps": 96
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835555,
+      "budget": 450,
+      "inputHash": "d256ff10e0f573844b58f03bff55c144d459dd8689a0367d45dfb85a4b374c0b",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 88
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835556,
+      "budget": 450,
+      "inputHash": "fe01053f93a1cc5a6d90e1e067fa82a9400682cb11c9e0399a2a57a34c9492db",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 80
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835557,
+      "budget": 450,
+      "inputHash": "a6d27722a3125c8b976e26dfa8920e3c61aecb3ef2ace36bfbfbeeb2068224a0",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checksum-stages",
+      "seed": 757835558,
+      "budget": 450,
+      "inputHash": "d19f17cb071fc47f07389d45d3958716b70eada6dc309d632b4a0daa816c1319",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 17,
+        "oracleOps": 104
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 14,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836547,
+      "budget": 450,
+      "inputHash": "03d3be0b7b1804dcee98b6697c401db2716698c65333ea505ae1cf1264d29609",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836548,
+      "budget": 450,
+      "inputHash": "dbcb02c4330461483bbfed1ee2e167b0e850d7a180e565742749bd35404fb7ad",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836549,
+      "budget": 450,
+      "inputHash": "fda10d7ee5abc8c44a30d6d6b3d4ff597ba98cfbfbcfeb4d3ce468acda378a00",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836550,
+      "budget": 450,
+      "inputHash": "9c424ff6c31e8864b50030f5f115a8144021bab4122668b42c77d09750e31633",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836551,
+      "budget": 450,
+      "inputHash": "731eff411e1522ffe0f5a93b4ad2a91bdfec571d48c70fb2e3a6f8f321f6c1ed",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836552,
+      "budget": 450,
+      "inputHash": "6684740d151d222d6b2713b0b0d9ae3602337d4ffbbf1fb1c936d9096fe23e0e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836553,
+      "budget": 450,
+      "inputHash": "a389aae7723045a3b164a45030c6c372f4d192c94b38584b9626166ac6ff8aee",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836554,
+      "budget": 450,
+      "inputHash": "3a0abfb2a2785d8155f6ed074fc4230ec6066dd53543fac73e7a91061ce33e2d",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836555,
+      "budget": 450,
+      "inputHash": "5ddf08cd43b0a9a156b11958dce38121da308500da5d01c05af8c4b82d6b4fd0",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836556,
+      "budget": 450,
+      "inputHash": "d7ed911adbc5465f174747898b5f2c23144ee863e0daa2b54981f751668d713c",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836557,
+      "budget": 450,
+      "inputHash": "12c9e1a68c0541427a6c44694f4bc330c8c03ff1003b8c20336367c2bbdad350",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "dual-flag-routing",
+      "seed": 757836558,
+      "budget": 450,
+      "inputHash": "558afba7f377eed36421e3b0ef19ee4a18cb71a53e464e098546c63d33df55b7",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 10,
+        "oracleOps": 63
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 76,
+        "route": "macro_failed_safe_fallback",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837547,
+      "budget": 450,
+      "inputHash": "59ded511cd52b38871f975212fd6b234c505481952767d7a3e29243d47d82107",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 22,
+        "oracleOps": 135
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837548,
+      "budget": 450,
+      "inputHash": "3aef2c871de6593d34fd800104fc4930b99152716112de726002e1c8d5e9c949",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 26,
+        "oracleOps": 153
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837549,
+      "budget": 450,
+      "inputHash": "3c4ffb17bb85f7a4e02bdfac8fc0d88d544a55737133946ea398892f9b76cebb",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837550,
+      "budget": 450,
+      "inputHash": "6680ede385d1c0af77d8b2440773269be0d9257e2645c2d0c37ff6f5b9688d58",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 126
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837551,
+      "budget": 450,
+      "inputHash": "a4a6b060f793e6deb74db06174db8ecd98eaacc595972fb183a43212c845487a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837552,
+      "budget": 450,
+      "inputHash": "e086f9c8410b48db3ef00d3d3347df3de29e52a27e86f8fbe209cb9ae66923e4",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 130,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 130,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 130,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837553,
+      "budget": 450,
+      "inputHash": "a2537bf8ce21a9ae8cf3caf0f75cd49b6c71234c0387e3b5bf6feb689a8005e5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 94,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837554,
+      "budget": 450,
+      "inputHash": "cbdf965e60f39fa02ae320f3ccf5096c22aa5a4072ba73ffa500eb50d4221c53",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 31,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 121,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837555,
+      "budget": 450,
+      "inputHash": "f615a4244c971c4b6d2703cdc3aa8b1978671b096aeddbdf18a21d01694b2cb1",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 112,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837556,
+      "budget": 450,
+      "inputHash": "3bd91cd9726e859ee0e4843129da96b2062aa7d116fd7cf554693f4a4fd2bc06",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 29,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 103,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837557,
+      "budget": 450,
+      "inputHash": "a658572f51cd06a1c685ad0b69f7593e31edee67f00bb259df684bdfec7f3b11",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 31,
+        "oracleOps": 162
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 85,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "panel-latches",
+      "seed": 757837558,
+      "budget": 450,
+      "inputHash": "06dad39e59c5dc8d9b661bc6bf8e15f0db9951e8b3f441717dab6eeec9b563ae",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 32,
+        "oracleOps": 171
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838547,
+      "budget": 450,
+      "inputHash": "7a73f6f36fa88aba5e393efcacdd08f75d5362d591a957ca2df72028381d852f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 15,
+        "oracleOps": 55
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838548,
+      "budget": 450,
+      "inputHash": "b80bd898c33266a234f2d20880fb83e94dd485a5f7e37883e99ac51efc786b74",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 65
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838549,
+      "budget": 450,
+      "inputHash": "f7efa98a271da404de9870ca4e5ffb4859f81bf1c7c4d399d8bdd73319077838",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838550,
+      "budget": 450,
+      "inputHash": "293c5bb16afb0f96469e5bfafc5df412bf24d579a0849f0661b43ec8e15afa30",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838551,
+      "budget": 450,
+      "inputHash": "9aceb00b823eb50ba22dbef6ab7ce39310335beae55a4ac20512983ef254a78f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838552,
+      "budget": 450,
+      "inputHash": "84b819cb90e8c6dd079944ac4ffac9afb69ccb2f7c342ef895367c7e55a3178a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 18,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838553,
+      "budget": 450,
+      "inputHash": "d58edb5689b855a2f70683a3718114bd907b2e18f67e4ee03fedd8539913bb72",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838554,
+      "budget": 450,
+      "inputHash": "b4809e0d38c63279ca8afbcc407fdf6740ac22698aa430bbc39fd2553b6eac7a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838555,
+      "budget": 450,
+      "inputHash": "eb9a5c6dedcbff2546949ccbd4eb704c2bf617f5b480b002c933b9c15997333e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838556,
+      "budget": 450,
+      "inputHash": "ba187c6e65683322fdb7034cd204969ca1ad2d9227e74e58c50672f9fced336b",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 16,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838557,
+      "budget": 450,
+      "inputHash": "e0ec1997c40c86f528ab1b00eb87f26293e0539f6aa5216800e4ff1a302a4099",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "budgeted-cart",
+      "seed": 757838558,
+      "budget": 450,
+      "inputHash": "c42672cf42bff0d41c7fd912b9c1d51fe023eb52a7c41c5a4c6ca8082473aee9",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 17,
+        "oracleOps": 60
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 5,
+        "used": 30,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839547,
+      "budget": 450,
+      "inputHash": "c993c035be9fee90c87ceb3ab847fbcef799b124f2c0dcd4527fba7216bfcd7a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839548,
+      "budget": 450,
+      "inputHash": "8f2c75d59eb49e40c552c2afa89797ccd472b5e4d886fd8891b081cd44d2b056",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839549,
+      "budget": 450,
+      "inputHash": "1b768b3884f2a458cfb2934fbc26ff49e5ccda25eabdf80f4109cabac000fab8",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839550,
+      "budget": 450,
+      "inputHash": "0888cd6a49f175872885d662795adf3b61bf358ae55db72cecdb78a4dc882e03",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839551,
+      "budget": 450,
+      "inputHash": "7f2419e41e8a3debc5bd85677a58f29b9b48bd217c54270d2b9888ff88fd9ff9",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839552,
+      "budget": 450,
+      "inputHash": "0aa1fdd7de71f62fd6589f064a9ca24cbfe40e527306d7aa4887514ee6fb70c6",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839553,
+      "budget": 450,
+      "inputHash": "f5deced62bb7f6078925f1e3cf988aef11cbcd453c0609bc82f996416231f8e9",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839554,
+      "budget": 450,
+      "inputHash": "b30a72ffbcbaa48e8937d8b2cf3b635d227dffdbd98fd246004062b610a60328",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839555,
+      "budget": 450,
+      "inputHash": "84a0dad2e3a18c61a53a05a1231ab6b4190a3fead26a1c38e858d2dddd97eef4",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839556,
+      "budget": 450,
+      "inputHash": "4591d5d26f8f311a3757c8681b0c09414466f212a71b266799875626d3c30c52",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 15,
+        "oracleOps": 84
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839557,
+      "budget": 450,
+      "inputHash": "019fe78f6185fc8b876ec79e37d548110de941e1199599e1c372ebfaa30fa5c8",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 14,
+        "oracleOps": 77
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "keyed-transform",
+      "seed": 757839558,
+      "budget": 450,
+      "inputHash": "0a18f670e4d21e70568118aa76e563416bdf0f198718f9aef2c59508aa491d31",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 13,
+        "oracleOps": 70
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 46,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 39,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840547,
+      "budget": 450,
+      "inputHash": "9383977000e399f29c67ff41323b55a08bf058be85785f6926e0a147f89c7f3e",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840548,
+      "budget": 450,
+      "inputHash": "0d343568f83de68e8670407dfde9a781f4b7ca993de680aa1a29002117437524",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840549,
+      "budget": 450,
+      "inputHash": "5240f863a7e78a4f3164d94df9698a31b876d2e0548ee44a69a91d4193e89bb1",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840550,
+      "budget": 450,
+      "inputHash": "4bd3bda8a2b45098165481444db26588526e990faf4a11a13a6099837989b7a5",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840551,
+      "budget": 450,
+      "inputHash": "df102c67b2a441578e48be785d3061244733e3ff6f7bdd8fb3e00f43eb5492a6",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840552,
+      "budget": 450,
+      "inputHash": "a9d13f77805d140d3dce3e340a13bf62300199abf77a271ff505261fc73389f8",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840553,
+      "budget": 450,
+      "inputHash": "e31be3b42a3869a85851c6f71539cc3a1d6cd6a8a2bcb884e748dac2849b5b67",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840554,
+      "budget": 450,
+      "inputHash": "72baf415b78443a5128b6c18a359ddd18b7d897873fa5075a5a9bab87a2e7a1d",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840555,
+      "budget": 450,
+      "inputHash": "c69ac139fbdd6f6db502d5116f86005be31e8ef6cac68b3ab210b2e8c2e74820",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840556,
+      "budget": 450,
+      "inputHash": "6b7f11cb133cf308fcd1cef70cc1ac867b60dbd19ec14f957e2bae4a45d7c954",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840557,
+      "budget": 450,
+      "inputHash": "25fd4aab80649441c95ff4772e7cb76901b18f199345b411a8415b01b4326772",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    },
+    {
+      "family": "locked-terminal",
+      "seed": 757840558,
+      "budget": 450,
+      "inputHash": "5aa0e1448d12a82e432466e5f2741e8b619ddabd92cd632ebeeba3301408b0d8",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 5,
+        "oracleOps": 25
+      },
+      "a": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "b": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": null,
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "r": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      },
+      "e": {
+        "solved": false,
+        "valid": 0,
+        "utility": 1,
+        "best": null,
+        "used": 25,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "abstain_no_verified_plan"
+      }
+    }
+  ],
+  "scope": "single-plan synthetic finite planning; identical budgets including verification reserve; no neural or general novelty claim"
+}

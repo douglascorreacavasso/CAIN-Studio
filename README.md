@@ -1,3 +1,7 @@
+# CAIN Studio R24 (candidato paralelo)
+
+[Planejamento criativo tipado, resultados e limites do R24](rodadas/CAIN-Studio-R24/README.md). R19 e linha Alpha preservados.
+
 # CAIN Studio R19 (candidato paralelo)
 
 [Nova linha R18/R19, testes locais e guia Windows](rodadas/CAIN-Studio-R19/README.md). A linha Alpha e seus instaladores anteriores permanecem preservados.

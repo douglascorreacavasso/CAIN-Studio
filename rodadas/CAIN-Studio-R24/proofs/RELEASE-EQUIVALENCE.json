@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "identical_responses": 288,
+  "source": "research frozen vs release wrapper, no retuning or new holdout claim",
+  "replay_redundancy_removed": true
+}

@@ -3,3 +3,6 @@
 
 # CAIN R19 candidate source: exact hashes
 rodadas/CAIN-Studio-R19/** -text
+
+# CAIN Studio R24 exact source manifest
+rodadas/CAIN-Studio-R24/** -text whitespace=cr-at-eol,-blank-at-eof

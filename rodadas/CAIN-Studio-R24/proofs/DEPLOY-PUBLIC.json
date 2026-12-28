@@ -1,0 +1,14 @@
+{
+  "status": "PASS_INSTALLED_NOT_OPENED",
+  "version": "24.0.0",
+  "installed_exe_sha256": "36313f01f538e54f40980c1dda6057bf1544e1df23d7723104f9cffc90a07908",
+  "installer_sha256": "c735c7c4f8bcad04ad0123fd8223d46b3a78126a5c5aad2aa9410fb93555652f",
+  "payload_files_verified": 365,
+  "R19_program_files_preserved": 330,
+  "R19_profile_files_preserved": 291,
+  "R19_backup_verified": true,
+  "R24_profile_not_created": true,
+  "no_force_close": true,
+  "no_restart": true,
+  "rollback": "Uninstall only R24; R19 isolated and backup preserved"
+}
