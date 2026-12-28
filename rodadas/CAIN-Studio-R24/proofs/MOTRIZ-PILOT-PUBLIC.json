@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "scope": "isolated real executor on two audited pure parent copies; unchanged catalog",
+  "native_executor_sha256": "94366aaa12d72a67e9b3f55eaea87c11affff2c51f051ac534b8bad580443635",
+  "catalog_counts_unchanged": true,
+  "request_sha": "4c5889f7d36d12ef06459427a9fff2ac9f294126ee8ea41d444cd649c554ec0c",
+  "r24": {
+    "route": "base_no_evidence",
+    "work": 24,
+    "path": [
+      "run-eco",
+      "run-limiar",
+      "compose-results",
+      "independent-check"
+    ]
+  },
+  "without_memory": {
+    "route": "base_no_evidence",
+    "work": 24,
+    "path": [
+      "run-eco",
+      "run-limiar",
+      "compose-results",
+      "independent-check"
+    ]
+  },
+  "checks": [
+    {
+      "operation": "run-eco",
+      "actual_native_executor": true,
+      "code_sha": "0b010667df0fe4e2b41e6fc8fec7315f7af16af1206eb94fb4a2237ba37cc2de",
+      "result_sha": "9d4da27b731094d47c56380c28201f353f3514da5fe3e3ef1250365a9358bdae"
+    },
+    {
+      "operation": "run-limiar",
+      "actual_native_executor": true,
+      "code_sha": "7c53c482d3296a6c5730372b4510e24ce395dea2d48fc47cfa28346981061fc6",
+      "result_sha": "72e93a0e15d57f7b5b401062c44cd2e57f124df47a3b93bd4865a7937905814a"
+    },
+    {
+      "operation": "compose-results",
+      "typed_object": true,
+      "result_sha": "bfc082e98db625b5957ca4b56020a76b67271b8ee934aca28ae25db7e3739455"
+    },
+    {
+      "operation": "independent-check",
+      "expected": {
+        "eco_media": 1.75,
+        "n": 6,
+        "limiar_classe": "alto"
+      },
+      "passed": true
+    }
+  ],
+  "motor_copies_isolated": true,
+  "runtime_code_not_modified": true,
+  "not_holdout": true
+}

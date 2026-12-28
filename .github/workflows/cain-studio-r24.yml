@@ -1,0 +1,37 @@
+name: CAIN Studio R24 - candidato tipado
+on:
+  pull_request:
+    paths: ['rodadas/CAIN-Studio-R24/**', '.github/workflows/cain-studio-r24.yml']
+  push:
+    branches: ['candidate/studio-r24-20261228']
+    paths: ['rodadas/CAIN-Studio-R24/**', '.github/workflows/cain-studio-r24.yml']
+permissions:
+  contents: read
+jobs:
+  symbolic-gates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: rodadas/CAIN-Studio-R24
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify exact candidate source
+        run: |
+          python - <<'PY'
+          import json,hashlib,pathlib
+          m=json.loads(pathlib.Path('SOURCE-MANIFEST.json').read_text())
+          for p,v in m.items():assert hashlib.sha256(pathlib.Path(p).read_bytes()).hexdigest()==v['sha256'],p
+          print('Manifest',len(m),'PASS')
+          PY
+      - name: Typed planner, independent verification, legacy
+        run: |
+          node tests/smoke.cjs
+          node tests/replay-holdout.cjs
+          python -m py_compile native/R19/desktop/planning_service.py native/R19/desktop/desktop.py

@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "entry": "Node --permission bridge.cjs",
+  "legacy_exact": true,
+  "independent_positive_verified": true,
+  "feedback_receipt_verified": true,
+  "forged_receipt_refused": true,
+  "isolated_process": true,
+  "not_holdout": true
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "installer_sha256": "c735c7c4f8bcad04ad0123fd8223d46b3a78126a5c5aad2aa9410fb93555652f",
+  "bytes": 49992896,
+  "payload_files": 365,
+  "exe_sha256": "36313f01f538e54f40980c1dda6057bf1544e1df23d7723104f9cffc90a07908",
+  "side_by_side": true,
+  "no_restart": true,
+  "no_force_close": true,
+  "Windows_profile_api_dll_only": true
+}

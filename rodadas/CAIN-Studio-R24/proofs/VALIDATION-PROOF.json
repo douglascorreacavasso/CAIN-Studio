@@ -1,0 +1,2215 @@
+{
+  "phase": "validation",
+  "seed0": 22000,
+  "trainFamilies": [
+    "assembly-chain",
+    "material-transfer",
+    "palette-pair"
+  ],
+  "validationFamilies": [
+    "numeric-offset",
+    "cross-gate"
+  ],
+  "holdoutFamilies": [
+    "switch-network",
+    "graph-resource",
+    "layout-packing",
+    "recipe-branch",
+    "math-coupled",
+    "isolated-target"
+  ],
+  "trainingReceipts": 24,
+  "memoryPatterns": 19,
+  "gates": [
+    {
+      "name": "Legacy R19 request equivalence",
+      "passed": true,
+      "details": {
+        "method": "exact_strategy",
+        "used": 144,
+        "status": "proposed"
+      }
+    },
+    {
+      "name": "Receiver proof and replay refusal",
+      "passed": true,
+      "details": {
+        "feedback": 25,
+        "negativePatterns": 6
+      }
+    },
+    {
+      "name": "Malformed and tiny budget",
+      "passed": true,
+      "details": true
+    },
+    {
+      "name": "Memory reload is exact",
+      "passed": true,
+      "details": 19
+    }
+  ],
+  "metrics": {
+    "120": {
+      "strong_astar": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 6,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 12,
+        "meanUtility": 0.75,
+        "meanDiversity": 1,
+        "meanUsed": 90,
+        "meanMs": 0.7550833333333363,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "R22": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 9,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 15,
+        "meanUtility": 1,
+        "meanDiversity": 1.25,
+        "meanUsed": 90,
+        "meanMs": 0.8134666666666988,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "R23_learned": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 6,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 12,
+        "meanUtility": 0.75,
+        "meanDiversity": 1,
+        "meanUsed": 103.5,
+        "meanMs": 0.39793333333333675,
+        "transferPaths": 12,
+        "foreignDomainOptions": 12,
+        "composed": 54
+      },
+      "R23_empty": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 9,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 15,
+        "meanUtility": 1,
+        "meanDiversity": 1.25,
+        "meanUsed": 90,
+        "meanMs": 0.6124416666666738,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      }
+    },
+    "450": {
+      "strong_astar": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 6,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 12,
+        "meanUtility": 0.75,
+        "meanDiversity": 1,
+        "meanUsed": 255,
+        "meanMs": 8.082449999999994,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "R22": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 9,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 21,
+        "meanUtility": 1,
+        "meanDiversity": 1.75,
+        "meanUsed": 255,
+        "meanMs": 0.33352500000000873,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "R23_learned": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 9,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 18,
+        "meanUtility": 1,
+        "meanDiversity": 1.5,
+        "meanUsed": 282.5,
+        "meanMs": 1.4604249999999865,
+        "transferPaths": 18,
+        "foreignDomainOptions": 12,
+        "composed": 183
+      },
+      "R23_empty": {
+        "cases": 12,
+        "reachable": 9,
+        "solved": 9,
+        "correctAbstentions": 3,
+        "invalid": 0,
+        "alternatives": 21,
+        "meanUtility": 1,
+        "meanDiversity": 1.75,
+        "meanUsed": 255,
+        "meanMs": 0.3775000000000072,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      }
+    }
+  },
+  "byFamily": {
+    "numeric-offset": {
+      "a": {
+        "cases": 12,
+        "reachable": 6,
+        "solved": 0,
+        "correctAbstentions": 6,
+        "invalid": 0,
+        "alternatives": 0,
+        "meanUtility": 0.5,
+        "meanDiversity": 0,
+        "meanUsed": 285,
+        "meanMs": 8.783883333333344,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "b": {
+        "cases": 12,
+        "reachable": 6,
+        "solved": 6,
+        "correctAbstentions": 6,
+        "invalid": 0,
+        "alternatives": 12,
+        "meanUtility": 1,
+        "meanDiversity": 1,
+        "meanUsed": 285,
+        "meanMs": 1.0597500000000366,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "c": {
+        "cases": 12,
+        "reachable": 6,
+        "solved": 3,
+        "correctAbstentions": 6,
+        "invalid": 0,
+        "alternatives": 6,
+        "meanUtility": 0.75,
+        "meanDiversity": 0.5,
+        "meanUsed": 285,
+        "meanMs": 1.4740666666666868,
+        "transferPaths": 6,
+        "foreignDomainOptions": 12,
+        "composed": 225
+      },
+      "d": {
+        "cases": 12,
+        "reachable": 6,
+        "solved": 6,
+        "correctAbstentions": 6,
+        "invalid": 0,
+        "alternatives": 12,
+        "meanUtility": 1,
+        "meanDiversity": 1,
+        "meanUsed": 285,
+        "meanMs": 0.8189249999999978,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      }
+    },
+    "cross-gate": {
+      "a": {
+        "cases": 12,
+        "reachable": 12,
+        "solved": 12,
+        "correctAbstentions": 0,
+        "invalid": 0,
+        "alternatives": 24,
+        "meanUtility": 1,
+        "meanDiversity": 2,
+        "meanUsed": 60,
+        "meanMs": 0.05364999999998569,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "b": {
+        "cases": 12,
+        "reachable": 12,
+        "solved": 12,
+        "correctAbstentions": 0,
+        "invalid": 0,
+        "alternatives": 24,
+        "meanUtility": 1,
+        "meanDiversity": 2,
+        "meanUsed": 60,
+        "meanMs": 0.08724166666667088,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      },
+      "c": {
+        "cases": 12,
+        "reachable": 12,
+        "solved": 12,
+        "correctAbstentions": 0,
+        "invalid": 0,
+        "alternatives": 24,
+        "meanUtility": 1,
+        "meanDiversity": 2,
+        "meanUsed": 101,
+        "meanMs": 0.38429166666663644,
+        "transferPaths": 24,
+        "foreignDomainOptions": 12,
+        "composed": 12
+      },
+      "d": {
+        "cases": 12,
+        "reachable": 12,
+        "solved": 12,
+        "correctAbstentions": 0,
+        "invalid": 0,
+        "alternatives": 24,
+        "meanUtility": 1,
+        "meanDiversity": 2,
+        "meanUsed": 60,
+        "meanMs": 0.17101666666668316,
+        "transferPaths": 0,
+        "foreignDomainOptions": 0,
+        "composed": 0
+      }
+    }
+  },
+  "paired": {
+    "120": {
+      "c_a": {
+        "win": 0,
+        "loss": 0,
+        "tie": 12
+      },
+      "c_d": {
+        "win": 0,
+        "loss": 3,
+        "tie": 9
+      },
+      "b_a": {
+        "win": 3,
+        "loss": 0,
+        "tie": 9
+      }
+    },
+    "450": {
+      "c_a": {
+        "win": 3,
+        "loss": 0,
+        "tie": 9
+      },
+      "c_d": {
+        "win": 0,
+        "loss": 0,
+        "tie": 12
+      },
+      "b_a": {
+        "win": 3,
+        "loss": 0,
+        "tie": 9
+      }
+    }
+  },
+  "rows": [
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22000,
+      "inputHash": "5be265591cc9128d3a849320c8a6c24c61e7a67740238e837edcda39a3a51c59",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 2.5013000000000147,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 4.011900000000082,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.5185999999999922,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 1.735900000000015,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22001,
+      "inputHash": "273a90fef3b25472b60defb03732fac20134d3614c4e22b4d81bf00e30b82626",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.9635000000000673,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.20209999999997308,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.4838000000000875,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.2280999999999267,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22002,
+      "inputHash": "79a57e32fe48782e702c0296c01f0d7ad82c1e1b6b83ff09abb446f82c9bca78",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.5382000000000744,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 4.243900000000053,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.6440000000000055,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.16280000000006112,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22003,
+      "inputHash": "f31bdde6a671df9240294e65a9b86d1e3ee4e5cd62cd7ffa2ad1a9526f975c22",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.5712999999999511,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 0.22290000000009513,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.5090999999999894,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 0.5095000000000027,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22004,
+      "inputHash": "af405541b5eb826f200d08c1c46cb197c216be9741a37597bdb20e8da758607d",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 2.4967000000000326,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 0.3321000000000822,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.3369000000000142,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 3.529199999999946,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 120,
+      "seed": 22005,
+      "inputHash": "22309c1877ab27f4b352772fc64da4af43bb79ed57f4863efb0aabc894aeac55",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 1.598700000000008,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 0.17709999999999582,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 120,
+        "ms": 0.43830000000002656,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 8
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 1,
+        "valid": 1,
+        "best": 8,
+        "utility": 1,
+        "diversity": 1,
+        "used": 120,
+        "ms": 0.17660000000000764,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23000,
+      "inputHash": "29a0a1803d1fea6affd33aff6faf4888e963ff1dc22346375de70d8dafff61e6",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.14060000000006312,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.0986000000000331,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.26490000000001146,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.5800000000000409,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23001,
+      "inputHash": "cf2168a89f9cefb154fc7dc99303049c7602c06848122bb2aae809b231b67b9c",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.04800000000000182,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.09410000000002583,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.25750000000005,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.09310000000004948,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23002,
+      "inputHash": "d36930f838d7852a744e2b50b3a40ca5f76aeab02a8a0e317fd15de37cfeef45",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.048499999999989996,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.10450000000003001,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.2520999999999276,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08010000000001583,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23003,
+      "inputHash": "086b9e0c71b4c256930a81ebbbfdb6f338c3b06aec03a9907baed2d506993f1e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.04949999999996635,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08670000000006439,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.5397000000000389,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.0905999999999949,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23004,
+      "inputHash": "36cdefe4fa9764f44c3438f4d54ca533ba32cbb60f0bf6f29ccee16b8e2f1416",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 12,
+        "oracleOps": 60
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.05249999999989541,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08519999999998618,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.26949999999999363,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08010000000001583,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 120,
+      "seed": 23005,
+      "inputHash": "f57caaafddc78068bb77df8231bf3e05a7318e746d76babcfe01c2fc3d439d2f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 12,
+        "oracleOps": 60
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.052199999999970714,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.10249999999996362,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 87,
+        "ms": 0.2607999999999038,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08330000000000837,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22000,
+      "inputHash": "41cb2f8f73600fc06d01d80528127bada1ffbb558e06f2d44a68c9eb9f4d8d51",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 1.788599999999974,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.5745000000000573,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 1.6480999999999995,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 29
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.5670000000000073,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22001,
+      "inputHash": "b0aa2bc37360649d0ec07d68f017025bb91f58026166fca345c60c4a974f78c7",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 9.639499999999998,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.4864000000000033,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.8966000000000349,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 29
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 1.0120999999999185,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22002,
+      "inputHash": "2ee84d622dfc6423f5caa113b9d3be7b0a93fb39db0be045df316f1c42f65f0e",
+      "oracle": {
+        "reachable": false,
+        "optimal": null,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 1.594600000000014,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.5688999999999851,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.5991999999999962,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 0
+        },
+        "composed": 29
+      },
+      "d": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 1,
+        "diversity": 0,
+        "used": 450,
+        "ms": 0.5335000000000036,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22003,
+      "inputHash": "8973dab727b46467ce7ca74ceda94700f6e3bf20ded191faf89cfb6f556efe96",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 450,
+        "ms": 11.011100000000056,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.6607000000000198,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 8,
+        "utility": 1,
+        "diversity": 2,
+        "used": 450,
+        "ms": 10.29570000000001,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 30
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.435100000000034,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22004,
+      "inputHash": "7c1fa0d8dee959f1bd5fdc6f2b72774982396725dbf48c697a241bb0bf178aaf",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 450,
+        "ms": 3.0518999999999323,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.5836000000000467,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 8,
+        "utility": 1,
+        "diversity": 2,
+        "used": 450,
+        "ms": 0.7198000000000775,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 30
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.41190000000005966,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "numeric-offset",
+      "budget": 450,
+      "seed": 22005,
+      "inputHash": "fb4cc045ec611eacfde0b9f71e13b704795490607514cbb738c8555edadeee34",
+      "oracle": {
+        "reachable": true,
+        "optimal": 8,
+        "states": 214,
+        "oracleOps": 1127
+      },
+      "a": {
+        "status": "abstain_budget",
+        "solved": false,
+        "sound": true,
+        "proposed": 0,
+        "valid": 0,
+        "best": null,
+        "utility": 0,
+        "diversity": 0,
+        "used": 450,
+        "ms": 69.65120000000002,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.6529000000000451,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 8,
+        "utility": 1,
+        "diversity": 2,
+        "used": 450,
+        "ms": 0.598700000000008,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 30
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 3,
+        "valid": 3,
+        "best": 8,
+        "utility": 1,
+        "diversity": 3,
+        "used": 450,
+        "ms": 0.5253999999999905,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23000,
+      "inputHash": "900f6e82b79dba70629a65c860d4ff4103f9c07ed10cdcc8fe90dede3429c29e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.04189999999994143,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07899999999995089,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.7314999999999827,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.1490999999999758,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23001,
+      "inputHash": "da9712ad1a30f3bb8a14c48f2d56007a45259831a42cca696edf8a7004ec3436",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.04989999999997963,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.08019999999999072,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.5591999999999189,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07500000000004547,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23002,
+      "inputHash": "354ada4e1ca90c64e7ceca3a4cd0489c7c1ee0a9834b3167fec2b3f63a75effc",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.041600000000016735,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.09149999999999636,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.27359999999998763,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07180000000005293,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23003,
+      "inputHash": "c84ae36ba8d03b4562631f4676d9f2688e60421ac1355ef9c538a91f264a585f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 11,
+        "oracleOps": 54
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.041200000000003456,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07360000000005584,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.2539999999999054,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.6027000000000271,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23004,
+      "inputHash": "5507176a452a4a3614ec81aeb416846ce86fc2b187674da5f8363168a5f052f9",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 12,
+        "oracleOps": 60
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.03910000000007585,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07759999999996126,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.6868999999999232,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07420000000001892,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    },
+    {
+      "family": "cross-gate",
+      "budget": 450,
+      "seed": 23005,
+      "inputHash": "08800d4c685bd4010ad4c72a35e4655471cd7ce5ca8405c46940b9ed163eef11",
+      "oracle": {
+        "reachable": true,
+        "optimal": 5,
+        "states": 12,
+        "oracleOps": 60
+      },
+      "a": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.038799999999923784,
+        "transfer": null,
+        "composed": 0
+      },
+      "b": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07339999999999236,
+        "transfer": null,
+        "composed": 0
+      },
+      "c": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 115,
+        "ms": 0.2617999999999938,
+        "transfer": {
+          "available": 6,
+          "foreign_domain": 1,
+          "composite_candidates": 5,
+          "used_paths": 2
+        },
+        "composed": 1
+      },
+      "d": {
+        "status": "proposed",
+        "solved": true,
+        "sound": true,
+        "proposed": 2,
+        "valid": 2,
+        "best": 5,
+        "utility": 1,
+        "diversity": 2,
+        "used": 60,
+        "ms": 0.07219999999995252,
+        "transfer": {
+          "available": 0,
+          "foreign_domain": 0,
+          "composite_candidates": 0,
+          "used_paths": 0
+        },
+        "composed": 0
+      }
+    }
+  ],
+  "scope": "synthetic finite typed planning, independent oracle, equal transition budget; no global claims or learning neural weights"
+}

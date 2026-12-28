@@ -1,0 +1,2743 @@
+{
+  "phase": "validation",
+  "seed0": 41000,
+  "train": [
+    "inspection-stack",
+    "ledger-check",
+    "relay-lock"
+  ],
+  "validation": [
+    "checkpoint-merge",
+    "gated-paint"
+  ],
+  "holdout": [
+    "checksum-stages",
+    "dual-flag-routing",
+    "panel-latches",
+    "budgeted-cart",
+    "keyed-transform",
+    "locked-terminal"
+  ],
+  "calibratedRecords": 4,
+  "metrics": {
+    "120": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 14,
+        "totalWork": 336,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "450": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 14,
+        "totalWork": 336,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 61.666666666666664,
+        "totalWork": 1480,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    }
+  },
+  "byFamily": {
+    "checkpoint-merge": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 38,
+        "totalWork": 912,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 38,
+        "totalWork": 912,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 8,
+        "totalWork": 192,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 38,
+        "totalWork": 912,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    },
+    "gated-paint": {
+      "a": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 85.33333333333333,
+        "totalWork": 2048,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "b": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 85.33333333333333,
+        "totalWork": 2048,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      },
+      "r": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 20,
+        "totalWork": 480,
+        "valid": 24,
+        "macroSuccess": 24,
+        "failedFallback": 0
+      },
+      "e": {
+        "n": 24,
+        "reachable": 24,
+        "solved": 24,
+        "correctAbstentions": 0,
+        "meanUtility": 1,
+        "meanWork": 85.33333333333333,
+        "totalWork": 2048,
+        "valid": 24,
+        "macroSuccess": 0,
+        "failedFallback": 0
+      }
+    }
+  },
+  "paired": {
+    "120": {
+      "costWin": 24,
+      "costLoss": 0,
+      "costTie": 0,
+      "utilityWin": 0,
+      "utilityLoss": 0,
+      "utilityTie": 24
+    },
+    "450": {
+      "costWin": 24,
+      "costLoss": 0,
+      "costTie": 0,
+      "utilityWin": 0,
+      "utilityLoss": 0,
+      "utilityTie": 24
+    }
+  },
+  "rows": [
+    {
+      "family": "checkpoint-merge",
+      "seed": 41000,
+      "budget": 120,
+      "inputHash": "2e2a2a506cd7bbb3ce4198cc4d53783483a7d6a5b8728bc9d07c79c71ee89ab4",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41001,
+      "budget": 120,
+      "inputHash": "2aba55dcd74557e19235375eb497a24330cfa57ecf53110335d4dc55509a6627",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41002,
+      "budget": 120,
+      "inputHash": "9b4e61477a21f096b02b6e7da92953bb581a7f8e92ce082bd9bbd1bf8576226e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41003,
+      "budget": 120,
+      "inputHash": "1be21f44f770136e733951314c45213d6631ae700b703ca2494404b328df5da5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41004,
+      "budget": 120,
+      "inputHash": "ab07174f554a4676c4525c8a202cdf16cf2b0b2153e64f2077b0b3702ab39eb8",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41005,
+      "budget": 120,
+      "inputHash": "9a3cbdcbeacde6a496e33a3394fc3b2b9aceee389b951c0e068eaa13a511366d",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41006,
+      "budget": 120,
+      "inputHash": "2f78cc8ebbaa3c1897fcc8e9cd13cfff945684b342f0bed479d51f24df6e23ac",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41007,
+      "budget": 120,
+      "inputHash": "b6ad3de49dea426fca4d2c04c171b8f696c7d287155315c0b4b25def640a8356",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41008,
+      "budget": 120,
+      "inputHash": "9279eed7b556f5d36b2d0d38719c8a806d992fd12ebba335c9f20bc68952d4f5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41009,
+      "budget": 120,
+      "inputHash": "2a9cf3454132f7ee5e220e52b33c854c58020fdec007a8e78fa69f46c738b98e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41010,
+      "budget": 120,
+      "inputHash": "22a7b3fdbdb44a3d2927342c7c6d7f2a612a9de947059bdee90377e51289d938",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41011,
+      "budget": 120,
+      "inputHash": "ba49ad6800e3f33e976faa506d69b6d4535ba23c1c08f1ca08d5ac4cf21e97b7",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42000,
+      "budget": 120,
+      "inputHash": "708fa60ba9054c8a80c2ce9506a3aaa8bc5fcefbbe5f9d865a90c51166ea8b18",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42001,
+      "budget": 120,
+      "inputHash": "2df2380096f0a76eec3eb78e92754c770e8cb0beb9b1b4718fff5a7ac50c0eec",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42002,
+      "budget": 120,
+      "inputHash": "7e904b646e713ccd27c2ce3517253762efb6f17a54b3de037c25a6aadc56de20",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42003,
+      "budget": 120,
+      "inputHash": "f361636a63ed0bf64e42798d6e3c58c942f44dda3e6921701ac28f3876e7feb4",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42004,
+      "budget": 120,
+      "inputHash": "900df9b80cfa836f4a19491837555b83c34b95c56b819b5b229b58d15358f190",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 24,
+        "oracleOps": 136
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42005,
+      "budget": 120,
+      "inputHash": "a20583632c9b2bf1db7c81751d715ae317b1b49dcaaee7ff9a2ae6beae6b4879",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42006,
+      "budget": 120,
+      "inputHash": "a4086faf830ebc08f42f7e62afb7f36ee143f3241a1605cf422b84d55657ab30",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 23,
+        "oracleOps": 128
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42007,
+      "budget": 120,
+      "inputHash": "1ee23e8e8fcec9183232d79af565efd950f7534c2cb82a53e97b5ab6500df593",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42008,
+      "budget": 120,
+      "inputHash": "77c8519679e7e901c96213fe95eeb9b21bd6172fa716a198c0e51f2f7da2b6c7",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 19,
+        "oracleOps": 112
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42009,
+      "budget": 120,
+      "inputHash": "126af7caac16b037fe5b82628809b19a2b8780c72dd02a80e5158111914cf555",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 23,
+        "oracleOps": 128
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42010,
+      "budget": 120,
+      "inputHash": "83e7b3f424195ab2c3fe044914a2b517a22d7161c396ef52b5a04687e04a8862",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 24,
+        "oracleOps": 136
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42011,
+      "budget": 120,
+      "inputHash": "7e640086a608269e14d6112cd10e7265d7bd7e25bd6e2d3281e484075c917272",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41000,
+      "budget": 450,
+      "inputHash": "e709a40cf9349e3723b06b04b51ee77f882369fb0bfa0facb27a82847134ba87",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41001,
+      "budget": 450,
+      "inputHash": "2e85488175838616af54836325c02657d462b95cf2ef6fc1771d3384591879d4",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41002,
+      "budget": 450,
+      "inputHash": "e6b38b7acd478fb98fce5111823d049e1035afabae4ab73124dccdc317e7ea44",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41003,
+      "budget": 450,
+      "inputHash": "8de1927fde971b69fc9e99cccf8484ff3138fbd274949b0068a98ecf984499bd",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41004,
+      "budget": 450,
+      "inputHash": "fb6fc674f3312f5e2990b9572dc61a0ae6c6d1181e2a5cfe87b715c6ec678e92",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41005,
+      "budget": 450,
+      "inputHash": "87f26eaaad191bd88b8c955f5be5eacd118a98c02a9effdbcdb50b4753b19fc5",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41006,
+      "budget": 450,
+      "inputHash": "b6426db24537ed531d58fd5fd79d7d1be67dadf7c0db5a9d93319c6a1dd3c9fa",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41007,
+      "budget": 450,
+      "inputHash": "6934f8cc7874d36276a0b8901e17ddacfe4237cbd7d961bd84db73193d4d2f13",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 8,
+        "oracleOps": 36
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 34,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41008,
+      "budget": 450,
+      "inputHash": "7bd86d7c3a43dfe7b4a3eb5c626724bb515c5c696d6757483224fb736b748f0c",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41009,
+      "budget": 450,
+      "inputHash": "4009507f02fb40ac9c5b6cbd79d88476fb85144576807a5af0b87db6424a1b0f",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41010,
+      "budget": 450,
+      "inputHash": "98aeb0b72fcaea7d14763fbceda0e191ed1df10eda927d21dd62a617824bdfc2",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "checkpoint-merge",
+      "seed": 41011,
+      "budget": 450,
+      "inputHash": "674ec7515d95fc542e6b1050fa4817c5874c2da4c411ba2549c0c6a20d8a2a01",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 9,
+        "oracleOps": 42
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 8,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 40,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42000,
+      "budget": 450,
+      "inputHash": "205b2016aa4a7f2ffc01e3cc45191bc9a7270c93015b11be2b0efcbb0ab226a8",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42001,
+      "budget": 450,
+      "inputHash": "555e3d36d5d7fc60b003918101b2f5b1a6fe961c092593bd8251a6f112de6252",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42002,
+      "budget": 450,
+      "inputHash": "cc88854dfb46a789a7e647dcfd2620670057e6ee96a76a6a624b964da5b9bf25",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 92,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42003,
+      "budget": 450,
+      "inputHash": "a4ba3995aa60fd600f67469feaa8f648d45d1a64feb5de5e7b9e4ff0917c2604",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42004,
+      "budget": 450,
+      "inputHash": "3ed62038032c9aee8565293b6326fba890c61c963b90cffe6346d409b1e1369e",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 24,
+        "oracleOps": 136
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42005,
+      "budget": 450,
+      "inputHash": "afd31c1feb5357edf537bdf228c5c59c856f3c35d9ff56d2c9e484fa1a8a9406",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 27,
+        "oracleOps": 144
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42006,
+      "budget": 450,
+      "inputHash": "979daf410df6d4c2e9261ac5dc2f6ee7c221093933f158a67a0055986df1be09",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 23,
+        "oracleOps": 128
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 76,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42007,
+      "budget": 450,
+      "inputHash": "68a2abd047caa3920999195e2c74bc2230b573afbb7b0fcd443e1a32301d8846",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 108,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42008,
+      "budget": 450,
+      "inputHash": "36cd7c9c2873377f7872198053efdec8ffda4c021e83f8c767d1ec3ad9a1840a",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 19,
+        "oracleOps": 112
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42009,
+      "budget": 450,
+      "inputHash": "f101d06ffe09abfc1555846837d0b636e4766bd9ed9d76569a974136476d114c",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 23,
+        "oracleOps": 128
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 68,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42010,
+      "budget": 450,
+      "inputHash": "878e735023719f0fc57e30e47847e75d310e53e3d88a119f118a3bbc4106e7fd",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 24,
+        "oracleOps": 136
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 84,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    },
+    {
+      "family": "gated-paint",
+      "seed": 42011,
+      "budget": 450,
+      "inputHash": "101f22efb3b7ff14797496a48574bfc7a74439866417216e2f8afc7463cc5d43",
+      "oracle": {
+        "reachable": true,
+        "optimal": 4,
+        "states": 20,
+        "oracleOps": 120
+      },
+      "a": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "b": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": null,
+        "eligible": 0,
+        "status": "proposed"
+      },
+      "r": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 20,
+        "route": "verified_adaptive_macro",
+        "eligible": 1,
+        "status": "proposed"
+      },
+      "e": {
+        "solved": true,
+        "valid": 1,
+        "utility": 1,
+        "best": 4,
+        "used": 100,
+        "route": "base_no_evidence",
+        "eligible": 0,
+        "status": "proposed"
+      }
+    }
+  ],
+  "scope": "single-plan synthetic finite planning; identical budgets including verification reserve; no neural or general novelty claim"
+}
