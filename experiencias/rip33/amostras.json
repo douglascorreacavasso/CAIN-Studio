@@ -1,0 +1,331 @@
+[
+  {
+    "id": "DroneFarm-01",
+    "candidate": "47d70f7a",
+    "score": 0.860345,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas"
+    ]
+  },
+  {
+    "id": "DroneFarm-02",
+    "candidate": "2a3fc85a",
+    "score": 0.916771,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada"
+    ]
+  },
+  {
+    "id": "DroneFarm-03",
+    "candidate": "329c7c62",
+    "score": 0.888558,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas"
+    ]
+  },
+  {
+    "id": "DroneFarm-04",
+    "candidate": "1115c0d7",
+    "score": 0.884872,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada"
+    ]
+  },
+  {
+    "id": "DroneFarm-05",
+    "candidate": "4fb93edb",
+    "score": 0.887331,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas"
+    ]
+  },
+  {
+    "id": "DroneFarm-06",
+    "candidate": "9f260453",
+    "score": 0.860345,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada"
+    ]
+  },
+  {
+    "id": "DroneFarm-07",
+    "candidate": "c66747d7",
+    "score": 0.887331,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas"
+    ]
+  },
+  {
+    "id": "DroneFarm-08",
+    "candidate": "e1235ccf",
+    "score": 0.887331,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada"
+    ]
+  },
+  {
+    "id": "MarsCode-01",
+    "candidate": "376f405b",
+    "score": 0.837444,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-02",
+    "candidate": "ba8dd723",
+    "score": 0.837444,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-03",
+    "candidate": "c31a0b7f",
+    "score": 0.837444,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-04",
+    "candidate": "19b3c4a9",
+    "score": 0.834258,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-05",
+    "candidate": "291b9049",
+    "score": 0.832084,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-06",
+    "candidate": "9b60ae25",
+    "score": 0.907826,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "MarsCode-07",
+    "candidate": "0f3d81c9",
+    "score": 0.849475,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)",
+      "água fora da rota"
+    ]
+  },
+  {
+    "id": "CyberGrid-01",
+    "candidate": "6c37b75a",
+    "score": 0.937931,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-02",
+    "candidate": "36d41e56",
+    "score": 0.860345,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-03",
+    "candidate": "0f9244b2",
+    "score": 0.886207,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-04",
+    "candidate": "c5f1643d",
+    "score": 0.84099,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-05",
+    "candidate": "f8959691",
+    "score": 0.912069,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-06",
+    "candidate": "23a3fecd",
+    "score": 0.886207,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-07",
+    "candidate": "7b562c89",
+    "score": 0.937931,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "CyberGrid-08",
+    "candidate": "ea7d0c1d",
+    "score": 0.90965,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-01",
+    "candidate": "00d29ca1",
+    "score": 0.858106,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-02",
+    "candidate": "01c5bd15",
+    "score": 0.855867,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-03",
+    "candidate": "355c5c41",
+    "score": 0.846912,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-04",
+    "candidate": "9d3bda4e",
+    "score": 0.844066,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-05",
+    "candidate": "7af1400e",
+    "score": 0.886207,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-06",
+    "candidate": "67eb84f6",
+    "score": 0.912069,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-07",
+    "candidate": "d44d3296",
+    "score": 0.860345,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-08",
+    "candidate": "f6c9a542",
+    "score": 0.860345,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-09",
+    "candidate": "91c64fea",
+    "score": 0.914675,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo moedas",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  },
+  {
+    "id": "EcoCode-10",
+    "candidate": "5cf41b22",
+    "score": 0.912069,
+    "applied": [
+      "moedas coletáveis",
+      "objetivo chegada",
+      "chave e porta na rota (chave antes da porta)"
+    ]
+  }
+]
